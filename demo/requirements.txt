@@ -1,0 +1,5 @@
+# Pin the NumPy Agent API; pymdp 1.x uses a different JAX API.
+inferactively-pymdp==0.0.7.1
+numpy>=1.26,<3
+# Plotting dependency.
+matplotlib>=3.8,<4

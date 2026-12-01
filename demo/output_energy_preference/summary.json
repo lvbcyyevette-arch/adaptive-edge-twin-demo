@@ -1,0 +1,65 @@
+{
+  "seed": 7,
+  "rounds": 80,
+  "drift_round": 25,
+  "data_source": "synthetic simulation",
+  "summary": [
+    {
+      "policy": "frozen",
+      "phase": "before_drift",
+      "tasks": 75,
+      "deadline_miss_rate": 0.0,
+      "mean_energy_j": 0.8304024225639008,
+      "energy_mape_pct": 0.6518466405896828
+    },
+    {
+      "policy": "frozen",
+      "phase": "after_drift",
+      "tasks": 165,
+      "deadline_miss_rate": 0.3333333333333333,
+      "mean_energy_j": 1.4581214996514753,
+      "energy_mape_pct": 29.95165469843047
+    },
+    {
+      "policy": "adaptive",
+      "phase": "before_drift",
+      "tasks": 75,
+      "deadline_miss_rate": 0.0,
+      "mean_energy_j": 0.8304024225639008,
+      "energy_mape_pct": 0.6590583938672047
+    },
+    {
+      "policy": "adaptive",
+      "phase": "after_drift",
+      "tasks": 165,
+      "deadline_miss_rate": 0.024242424242424242,
+      "mean_energy_j": 1.7478867816531705,
+      "energy_mape_pct": 2.850055884761975
+    },
+    {
+      "policy": "active_inference",
+      "phase": "before_drift",
+      "tasks": 75,
+      "deadline_miss_rate": 0.0,
+      "mean_energy_j": 0.8304024225639008,
+      "energy_mape_pct": 1.8219590139013455
+    },
+    {
+      "policy": "active_inference",
+      "phase": "after_drift",
+      "tasks": 165,
+      "deadline_miss_rate": 0.3333333333333333,
+      "mean_energy_j": 1.4581214996514753,
+      "energy_mape_pct": 2.1443028421351387
+    }
+  ],
+  "active_policy": {
+    "deadline_penalty": 0.0,
+    "energy_weight": 0.4,
+    "policy_precision": 4.0,
+    "use_information_gain": true,
+    "change_probability": 0.02,
+    "cue_accuracy": 0.95
+  },
+  "pymdp_version": "0.0.7.1"
+}
